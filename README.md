@@ -28,6 +28,16 @@ I have worked in AI automation since 2021. I started with sales and marketing au
 
 Case studies with screenshots, tools and what was checked: https://nguyenhaiminh.com/en/projects
 
+## Open-source projects
+
+• **[parksmart-iot-parking](https://github.com/nguyenhaiminhcom/parksmart-iot-parking)** — smart parking system: microservices, license-plate OCR, LLM chatbot, ESP32 gates and a Unity digital twin (graduation thesis)
+
+• **[bookstore-react-express](https://github.com/nguyenhaiminhcom/bookstore-react-express)** — bookstore web app with React, TypeScript, Express, MongoDB and JWT auth
+
+• **[k8s-terraform-cicd](https://github.com/nguyenhaiminhcom/k8s-terraform-cicd)** — a small Flask service shipped with Docker, Kubernetes, Terraform and GitHub Actions
+
+• **[mycall-realtime-chat](https://github.com/nguyenhaiminhcom/mycall-realtime-chat)** — React Native chat and calls over Django Channels WebSockets and WebRTC
+
 ## How I work
 
 We confirm the scope in writing first. I build and test on your sample data, then hand over a working version with instructions and a list of what was checked and what was not. I communicate in English and Vietnamese.
